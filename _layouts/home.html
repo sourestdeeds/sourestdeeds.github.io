@@ -1,0 +1,18 @@
+---
+    
+
+layout: default
+---
+
+<div class="home">
+  {%- if page.title -%}
+    <h5 class="page-heading">{{ page.title }}</h5>
+  {%- endif -%}
+
+  <h1 class="visually-hidden">{{ site.title | escape }}</h1>
+
+  {{ content }}
+
+  
+
+</div>

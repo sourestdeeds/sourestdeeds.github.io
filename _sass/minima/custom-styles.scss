@@ -1,0 +1,45 @@
+// Placeholder to allow defining custom styles that override everything else.
+// (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+
+// Text for screen readers only
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Wide tables (the output of a notebook) scroll sideways instead of being cut off
+.post-content div > table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+// Justified text leaves wide gaps between the words of a narrow column
+@media screen and (max-width: 600px) {
+  .post-content, .home, .home p, .home li, .home div, .post-content p, .post-content li, .post-content blockquote, .jekyllcodex_accordion {
+    text-align: left !important;
+  }
+}
+
+// A paragraph that follows the caption of a figure
+.post-content center + p {
+  margin-top: 15px;
+}
+
+// Inside the sections of the home page: room after a caption, and equations wider than the screen scroll sideways
+.jekyllcodex_accordion center + p {
+  margin-top: 1.2rem;
+}
+mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

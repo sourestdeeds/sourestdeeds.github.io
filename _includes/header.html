@@ -1,0 +1,28 @@
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<header class="site-header">
+
+  <div class="wrapper">
+    {%- assign default_paths = site.pages | map: "path" -%}
+    {%- assign page_paths = site.header_pages | default: default_paths -%}
+    {%- assign titles_size = site.pages | map: 'title' | join: '' | size -%}
+    <a {% if page.url == "/" %} style="color: red;" {% endif %} class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a> 
+
+    {%- if titles_size > 0 -%}
+      <nav class="site-nav">
+        <div class="trigger">
+          {%- for path in page_paths -%}
+            {%- assign my_page = site.pages | where: "path", path | first -%}
+            {%- if my_page.mainnav -%}
+              {%- if my_page.url == "/search/" -%}
+                <a {% if my_page.url == page.url %} style="color: red;" {% endif %} class="page-link" href="{{ my_page.url | relative_url }}" aria-label="Search"><i class="fa fa-search" aria-hidden="true"></i></a>
+              {% else %}
+                <a {% if my_page.url == page.url %} style="color: red;" {% endif %} class="page-link" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
+              {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </nav>
+    {%- endif -%}
+  </div>
+</header>
