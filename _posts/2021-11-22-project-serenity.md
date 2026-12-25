@@ -30,4 +30,4 @@ In one run, the prediction was the closer of the two for 319 of 420 comparisons.
 - The comparisons were drawn repeatedly from the same test set, and as such are not independent.
 - The score of the model (R², where 1 is a perfect prediction) depends on how the data is divided. It was 0.70 in one run and 0.45 in another.
 
-The code and notebook are on [GitHub](https://github.com/sourestdeeds/dataSciencePortfolio/tree/main/Project%20Serenity). This summary of the work was rewritten in December 2026.
+This summary of the work was rewritten in December 2026.
